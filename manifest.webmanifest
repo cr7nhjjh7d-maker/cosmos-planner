@@ -1,0 +1,19 @@
+{
+ "name": "하늘·바다·우주 플래너",
+ "short_name": "하늘·바다·우주",
+ "description": "오늘 밤 달·별자리·달 없는 별 촬영 골든타임, 일출·노을·물때와 출사 주의 체크리스트, 행성별 나이·몸무게·빛의 속도 체험, 사진 일괄 EXIF 제거·스탬프·캡션. 모든 계산과 사진 처리는 기기 안에서, 로그인 없음.",
+ "lang": "ko",
+ "dir": "ltr",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#F2F6FD",
+ "theme_color": "#0F1A36",
+ "categories": ["utilities", "lifestyle", "photo", "education"],
+ "icons": [
+  { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+  { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+  { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+ ]
+}
